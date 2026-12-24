@@ -20,11 +20,13 @@
 6. **Who keeps it running**: the people, agents or systems behind it.
 7. **One last thing.** Then call back the opening image, thank the room, and leave a quiet closing slide up for questions.
 
+Build-up is what gets the room to react: hold the point back, pause, then let the slide land it. Give each section one such reveal, and write the pause into the notes.
+
 Section recaps double as the photo moment: tell the speaker to wait three seconds.
 
 Use the headline number once, then refer to it as the picture it became. Repeating it makes it smaller.
 
-Plan about 25 seconds a slide on average: 5–10 for a beat, 15–30 for a line, 60 or more for a demo. The printed length is an estimate that leaves out laughs, pauses and slow demos: leave a few minutes free and time one rehearsal.
+Plan about 25 seconds a slide on average: 5–10 for a beat, 15–30 for a line, 60 or more for a demo. The printed length is only an estimate. The first talk built this way (27 minutes planned) finished sooner than expected, so time one rehearsal aloud, and keep two or three skipped slides or a question for the room ready to fill the gap.
 
 ## Layouts (`template/keynote.py`)
 
